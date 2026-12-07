@@ -1,6 +1,6 @@
 # 🛍️ Shopcore
 
-## Getting Started 1
+## Getting Started
 
 Clone this Repository and then run:
 
